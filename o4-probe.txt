@@ -1,1 +1,2 @@
 Observation probe for the hub gate check (O4, O5).
+Step 4: a head without the app's check run.
