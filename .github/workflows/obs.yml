@@ -1,0 +1,8 @@
+name: obs
+on:
+  pull_request:
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "observation check for the hub's merge"
