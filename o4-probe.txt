@@ -1,3 +1,4 @@
 Observation probe for the hub gate check (O4, O5).
 Step 4: a head without the app's check run.
 Step 7: pull request P for the merge observation.
+Step 12: a second commit, head H2.
