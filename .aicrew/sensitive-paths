@@ -1,0 +1,5 @@
+# The paths a person merges under aicrew's merge rule A in this scratch
+# repository: a pull request that changes any of them, or this file, is
+# never merged by the hub. Written for the hub's merge observation.
+release CHANGELOG.md ^## \[
+.github/
