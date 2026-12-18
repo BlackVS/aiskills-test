@@ -1,3 +1,4 @@
 Observation probe for the hub gate check (O4, O5).
 Step 4: a head without the app's check run.
 Step 13: pull request P2, the one the hub may merge.
+obs 2026-12-18: one changed line for the repeat of the hub merge
