@@ -58,7 +58,7 @@ jobs:
                 elif ["push", "workflow_dispatch"] | index($run.event) | not then "no: its event is \($run.event | @json)"
                 elif $run.run_attempt != $attempt then "no: attempt \($attempt) is not the last one any more"
                 elif $run.status != "completed" then "no: it is not completed"
-                elif $run.conclusion != "failure" then "no: it ended as \($run.conclusion | @json)"
+                elif $run.conclusion != "cancelled" then "no: it ended as \($run.conclusion | @json)"
                 elif ($list.jobs | length) == 0 or $list.total_count != ($list.jobs | length) then
                   "error: the list of its jobs is not complete"
                 else
